@@ -700,7 +700,7 @@ if nav_page == "Home":
               </p>
               <div style="display:flex; flex-wrap:wrap; gap:8px;">
                 <span class="glass-pill"><i class="bi bi-shop" style="color:{PRIMARY};"></i> 3 Kanal Omnichannel</span>
-                <span class="glass-pill"><i class="bi bi-droplet-half" style="color:{PRIMARY};"></i> 5 Kategori Skincare</span>
+                <span class="glass-pill"><i class="bi bi-droplet-half" style="color:{PRIMARY};"></i> 9 Kategori Skincare</span>
                 <span class="glass-pill"><i class="bi bi-bar-chart-line-fill" style="color:{PRIMARY};"></i> 5 Modul Laporan Divisi</span>
               </div>
             </div>
