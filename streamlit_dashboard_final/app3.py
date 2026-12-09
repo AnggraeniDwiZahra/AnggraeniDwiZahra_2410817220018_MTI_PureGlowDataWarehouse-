@@ -101,16 +101,7 @@ def render_clean_table(df: pd.DataFrame) -> str:
 # Mencari style2_4.css (atau fallback ke versi sebelumnya)
 base_dir = Path(__file__).parent
 css_candidates = [
-    base_dir / ".streamlit" / "style2_7.css",
-    base_dir / "style2_7.css",
-    base_dir / ".streamlit" / "style2_6.css",
-    base_dir / "style2_6.css",
-    base_dir / ".streamlit" / "style2_5.css",
-    base_dir / "style2_5.css",
-    base_dir / ".streamlit" / "style2_4.css",
-    base_dir / "style2_4.css",
-    base_dir / ".streamlit" / "style2.css",
-    base_dir / "style2.css",
+    base_dir / ".streamlit" / "style3.css",
 ]
 css_path = next((p for p in css_candidates if p.exists()), None)
 css_text = css_path.read_text(encoding="utf-8") if css_path else ""
